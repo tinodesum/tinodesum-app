@@ -36,8 +36,8 @@ Ele **não pede** contatos, arquivos, microfone, localização, SMS nem ligaçõ
 **O arquivo é este mesmo?** Quem quiser conferir compara a impressão digital do arquivo baixado:
 
 ```
-SHA-256 do Tinodesum.apk (4.71.0)
-8cadd5f47a72748d36528166912aa4326a309fa709da7a4bf153a0e8b6d7aacd
+SHA-256 do Tinodesum.apk (4.72.0)
+9f2bac76238bdd42f698f0368c3933127e90e0a201944c03ef06a15c9a7a3f7d
 ```
 
 Todas as versões são assinadas com a mesma chave. O Android recusa uma atualização assinada por outra pessoa.
